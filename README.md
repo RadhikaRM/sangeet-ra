@@ -1,1 +1,2 @@
-# sangeet-ra
+# Sangeet R&A
+Run upgrade.sql in Supabase SQL Editor (after the original schema). Enable anonymous sign-ins. Admin user must be in public.admins. Upload index.html to the root of your GitHub repository and enable Pages from main / root. No build required. Add songs in Admin. Test on two browsers before sharing. Names, votes and suggestions are visible to anonymous authenticated guests. Browser storage is required to recover guest identity. Existing Apps Script data is not migrated. Never upload secret keys or passwords.
